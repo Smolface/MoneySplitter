@@ -22,3 +22,8 @@ If you have any issues let me know in Hack Club Slack Forum.
 
 # Installation
 
+Windows (Untested)
+Download the exe file from the Release and run it
+
+Linux
+Wine is required to run this program. Once Wine is configured, download the exe file from the latest release and run it.
