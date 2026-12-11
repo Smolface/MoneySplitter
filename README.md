@@ -14,6 +14,7 @@ What do the weights even do though? Well, it actually does something pretty cool
 With this fraction, we can multiply our original sum of currency (which in our example is $100) and use those smaller token values for each expense as our numerator and run through each equation and see each value for each expense, which returns in a dollar value.
 
 EXAMPLE USAGE:
+
 <img width="499" height="258" alt="image" src="https://github.com/user-attachments/assets/33ac0b36-820a-45e8-9bc0-e24399c87860" />
 
 If you have any issues let me know in Hack Club Slack Forum.
