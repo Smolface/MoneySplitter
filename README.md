@@ -17,6 +17,7 @@ EXAMPLE USAGE:
 
 <img width="499" height="258" alt="image" src="https://github.com/user-attachments/assets/33ac0b36-820a-45e8-9bc0-e24399c87860" />
 
+(Btw notice that there can be more than 2 decimals, restricting that to 2 decimals requires external libraries which will make my program harder to package and redistribute, so this will stay)
 If you have any issues let me know in Hack Club Slack Forum.
 
 # Installation
