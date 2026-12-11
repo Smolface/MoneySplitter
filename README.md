@@ -27,7 +27,7 @@ If you have any issues let me know in Hack Club Slack Forum.
 
 Windows (Untested)
 
-Download the exe file from the Release and run it
+Download the exe file from the Latest Release and run it
 
 Linux
 
