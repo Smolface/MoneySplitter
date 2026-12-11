@@ -18,6 +18,9 @@ EXAMPLE USAGE:
 <img width="499" height="258" alt="image" src="https://github.com/user-attachments/assets/33ac0b36-820a-45e8-9bc0-e24399c87860" />
 
 (Btw notice that there can be more than 2 decimals, restricting that to 2 decimals requires external libraries which will make my program harder to package and redistribute, so this will stay)
+
+Also, there is a limit of 100 enteries. I dont know why you would need that many, but if you do, then maybe you should move off of a program that was made within a day :p
+
 If you have any issues let me know in Hack Club Slack Forum.
 
 # Installation
